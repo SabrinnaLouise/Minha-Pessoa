@@ -11,7 +11,7 @@ Meu espaço dev ✨ mostrando quem eu sou, o que faço e o que estou aprendendo 
 
 ### 🙋‍♀️ Sobre mim
 
-- 🎓 Estudante de Ciência da Computação no CEUB, 3° semestre 
+- 🎓 Estudante de Ciência da Computação no IDP, 4° semestre 
 - 🎮 Amo tecnologia, quebra-cabeças e progamação!
 ---
 ### 🚀 Hard Skills
